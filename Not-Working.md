@@ -1,3 +1,3 @@
 # Issues
 * Pressing the + / - buttons too quickly in the cart will not properly add or remove from the cart.
-* Sometimes the cart page will refresh too quickly after adding/removing an item and not show the newly added/removed item. Refreshing the cart will show the updated cart.
+* Sometimes the cart page will refresh too quickly after adding/removing an item and not show the newly added/removed item. Refreshing the cart will show the properly updated cart.
