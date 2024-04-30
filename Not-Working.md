@@ -1,4 +1,6 @@
 # Issues
+### General
+* Website front + backend is deployed purely on google cloud run.
 ### Cart
 * Pressing the + / - buttons too quickly will not properly add or remove from the cart.
 * Sometimes the page will refresh too quickly after adding/removing an item and not show the newly added/removed item. Refreshing the page will show the properly updated cart.
