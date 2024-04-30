@@ -1,6 +1,4 @@
 # Issues
-### General
-* Website front + backend is deployed purely on google cloud run.
 ### Homepage
 * Clicking "view" on the products listed on the home page does not work.
 ### Cart
